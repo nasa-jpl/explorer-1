@@ -80,7 +80,7 @@ export const IconRight = {
     slots: {
       iconRight: {
         description:
-          'Appears to the right of the `default` slot. Override with `<template #iconLeft>`',
+          'Appears to the right of the `default` slot. Override with `<template #iconRight>`',
         components: { IconNext },
         template: `<IconNext class="text-xs ml-2" />`
       }
