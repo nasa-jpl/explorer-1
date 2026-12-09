@@ -1,6 +1,6 @@
 <template>
   <svg
-    class="IconBase"
+    class="IconHand IconBase"
     width="24"
     height="24"
     viewBox="0 0 24 24"

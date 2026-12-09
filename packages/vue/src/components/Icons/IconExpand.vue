@@ -7,7 +7,7 @@ export default defineComponent({
 </script>
 <template>
   <svg
-    class="IconBase"
+    class="IconExpand IconBase"
     xmlns="http://www.w3.org/2000/svg"
     height="24px"
     viewBox="0 -960 960 960"
