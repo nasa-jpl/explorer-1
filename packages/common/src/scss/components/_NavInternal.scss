@@ -84,7 +84,10 @@
         @apply cursor-pointer px-4 py-3 border-l-3 border-transparent text-xl text-gray-dark font-medium text-left leading-tight;
 
         @screen lg {
-          @apply mx-4 px-1 py-6 border-l-0 border-b-3 relative z-10 text-base whitespace-nowrap h-full;
+          @apply mx-2 px-1 py-6 border-l-0 border-b-3 relative z-10 text-base whitespace-nowrap h-full;
+        }
+        @screen xl {
+          @apply mx-3.5;
         }
 
         &:focus {
