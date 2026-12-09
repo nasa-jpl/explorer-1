@@ -47,7 +47,8 @@ export const AlignLeft = {
   args: {
     data: {
       ...BlockInlineImageData.block,
-      alignTo: 'left'
+      alignTo: 'left',
+      text: '<ul><li><a href="https://jpl.nasa.gov/go/quantum">https://jpl.nasa.gov/go/quantum</a></li></ul>'
     }
   }
 }
