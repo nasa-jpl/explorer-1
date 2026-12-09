@@ -2,7 +2,7 @@ export const IconDropdownTemplate = ({ customClass }) => {
   if (!customClass) customClass = ''
   return `
   <svg
-    class="IconBase ${customClass}"
+    class="IconDropdown IconBase ${customClass}"
     xmlns="http://www.w3.org/2000/svg"
     height="24px"
     viewBox="0 -960 960 960"

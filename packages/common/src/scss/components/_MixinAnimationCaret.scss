@@ -74,7 +74,7 @@
     > .arrow,
     > .arrow-fixed {
       @apply right-0 left-auto;
-      > svg {
+      > .IconCaret {
         @apply rotate-180;
       }
     }
