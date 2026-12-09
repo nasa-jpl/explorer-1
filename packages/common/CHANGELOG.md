@@ -1,5 +1,11 @@
 # @explorer-1/common
 
+## 3.0.1
+
+### Patch Changes
+
+- dbb89e8: Updating icon class names.
+
 ## 3.0.0
 
 ### Major Changes

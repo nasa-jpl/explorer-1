@@ -1,5 +1,13 @@
 # @explorer-1/vue
 
+## 2.0.1
+
+### Patch Changes
+
+- dbb89e8: Updating icon class names.
+- Updated dependencies [dbb89e8]
+  - @explorer-1/common@3.0.1
+
 ## 2.0.0
 
 ### Major Changes
