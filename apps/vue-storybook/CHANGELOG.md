@@ -1,5 +1,15 @@
 # @explorer-1/vue-storybook
 
+## 0.2.23
+
+### Patch Changes
+
+- Updated dependencies [dbb89e8]
+  - @explorer-1/common@3.0.1
+  - @explorer-1/html@2.0.1
+  - @explorer-1/vue@2.0.1
+  - @explorer-1/common-storybook@0.2.4
+
 ## 0.2.22
 
 ### Patch Changes
