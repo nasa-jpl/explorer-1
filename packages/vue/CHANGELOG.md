@@ -1,5 +1,11 @@
 # @explorer-1/vue
 
+## 2.0.2
+
+### Patch Changes
+
+- 51210aa: Prevent text overlap in BlockInlineImage layouts with wide images and long content.
+
 ## 2.0.1
 
 ### Patch Changes
