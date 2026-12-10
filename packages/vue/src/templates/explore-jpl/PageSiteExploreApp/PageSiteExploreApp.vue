@@ -12,7 +12,6 @@ import BlockStreamfield from './../../../components/BlockStreamfield/BlockStream
 import BlockLinkCarousel from './../../../components/BlockLinkCarousel/BlockLinkCarousel.vue'
 import BaseExploreApp from './../../explore-jpl/BaseExploreApp/BaseExploreApp.vue'
 import BaseButton from '../../../components/BaseButton/BaseButton.vue'
-import BaseLink from '../../../components/BaseLink/BaseLink.vue'
 import MetadataStacked from '../../../components/MetadataStacked/MetadataStacked.vue'
 import IconMap from '../../../components/Icons/IconMap.vue'
 
@@ -23,25 +22,14 @@ const props = defineProps({
   data: {
     type: Object as () => PageObject,
     default: undefined
+  },
+  /** used to override wait time in MetaDataStacked */
+  customWaitTimeLabel: {
+    type: String,
+    default: undefined
   }
 })
 const { data } = reactive(props)
-
-// Handle navigating back to Sites page
-const previousPath = computed(() => {
-  try {
-    const path = route.path
-
-    // Split URL segments and remove last item
-    const segements = path.split('/').filter(Boolean)
-    segements.pop()
-
-    // Return Sites path
-    return '/' + segements.join('/')
-  } catch (e) {
-    return '/'
-  }
-})
 
 // Handle opening map to focus on respective site
 const mapPath = computed(() => {
@@ -67,31 +55,17 @@ const mapPath = computed(() => {
   >
     <BaseExploreApp :nav-data="data.breadcrumb">
       <template #default>
-        <!-- back nav -->
-        <LayoutHelper
-          indent="col-2"
-          class="mb-5"
-        >
-          <BaseLink
-            class="BackToSitesBtn"
-            variant="primary"
-            :caret-left="true"
-            caret-margin-right="mr-1"
-            :to="previousPath"
-            >Back to Sites</BaseLink
-          >
-        </LayoutHelper>
-
         <!-- page title area -->
         <LayoutHelper indent="col-2">
           <DetailHeadline
             :title="data.title"
-            class="mb-5"
+            :label="data.themeTypeLabel"
+            class="my-5 lg:mt-10"
           />
           <MetadataStacked
             :location="data.location"
             :location-icon="data?.mapIcon?.url"
-            :wait="data?.waitTimeLabel"
+            :wait="customWaitTimeLabel || data?.waitTimeLabel"
           />
         </LayoutHelper>
 
@@ -131,9 +105,9 @@ const mapPath = computed(() => {
           indent="col-3"
           class="lg:mb-24 mb-12"
         >
-          <BaseButton :to="mapPath">
+          <BaseButton :href="mapPath">
             <template #iconLeft>
-              <IconMap class="mr-2 text-2xl" />
+              <IconMap class="mr-2 text-lg" />
             </template>
             <template #default>See on Map</template>
           </BaseButton>
@@ -151,8 +125,3 @@ const mapPath = computed(() => {
     </BaseExploreApp>
   </div>
 </template>
-<style lang="scss" scoped>
-.BackToSitesBtn {
-  margin-left: -10px;
-}
-</style>

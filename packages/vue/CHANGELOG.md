@@ -1,5 +1,71 @@
 # @explorer-1/vue
 
+## 2.0.1
+
+### Patch Changes
+
+- dbb89e8: Updating icon class names.
+- Updated dependencies [dbb89e8]
+  - @explorer-1/common@3.0.1
+
+## 2.0.0
+
+### Major Changes
+
+- f8436b9: Updating icons to Material Symbols
+
+### Patch Changes
+
+- Updated dependencies [f8436b9]
+  - @explorer-1/common@3.0.0
+
+## 1.1.21
+
+### Patch Changes
+
+- ceeb5ee: Dependency updates.
+- Updated dependencies [ceeb5ee]
+  - @explorer-1/common@2.1.9
+
+## 1.1.20
+
+### Patch Changes
+
+- 1c02529: Changing "See on map" button to be a regular link and not a router link. Avoids fatal network error.
+
+## 1.1.19
+
+### Patch Changes
+
+- 9a56758: Adds a custom wait time label prop to PageSiteExploreApp. This allows fetching an updated value.
+- ae5fb75: Fixing bottom margin of media hero on Explore JPL content template"
+
+## 1.1.18
+
+### Patch Changes
+
+- 008fc92: Fixing NuxtLink resolution error in BaseLink
+
+## 1.1.17
+
+### Patch Changes
+
+- 873cf1d: Fixing bug in AttractionCard with nested BaseLink components
+
+## 1.1.16
+
+### Patch Changes
+
+- b50fa5b: Fixing attraction theme labels'
+
+## 1.1.15
+
+### Patch Changes
+
+- de2df9a: Updates to prepare for Explore JPL. Most updates are concerned with improving UX on AttractionCard
+- Updated dependencies [de2df9a]
+  - @explorer-1/common@2.1.8
+
 ## 1.1.14
 
 ### Patch Changes

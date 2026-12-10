@@ -1,5 +1,29 @@
 # @explorer-1/common
 
+## 3.0.1
+
+### Patch Changes
+
+- dbb89e8: Updating icon class names.
+
+## 3.0.0
+
+### Major Changes
+
+- f8436b9: Updating icons to Material Symbols
+
+## 2.1.9
+
+### Patch Changes
+
+- ceeb5ee: Dependency updates.
+
+## 2.1.8
+
+### Patch Changes
+
+- de2df9a: Updates to prepare for Explore JPL. Most updates are concerned with improving UX on AttractionCard
+
 ## 2.1.7
 
 ### Patch Changes

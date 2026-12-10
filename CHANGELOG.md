@@ -1,5 +1,60 @@
 # explorer-1
 
+## 5.0.1
+
+### Patch Changes
+
+- dbb89e8: Updating icon class names.
+
+## 5.0.0
+
+### Major Changes
+
+- f8436b9: Updating icons to Material Symbols
+
+## 4.1.21
+
+### Patch Changes
+
+- ceeb5ee: Dependency updates.
+
+## 4.1.20
+
+### Patch Changes
+
+- d6224d5: prepare for release
+
+## 4.1.19
+
+### Patch Changes
+
+- ae5fb75: Fixing bottom margin of media hero on Explore JPL content template"
+- a33b870: release
+
+## 4.1.18
+
+### Patch Changes
+
+- 008fc92: Fixing NuxtLink resolution error in BaseLink
+
+## 4.1.17
+
+### Patch Changes
+
+- 873cf1d: Fixing bug in AttractionCard with nested BaseLink components
+
+## 4.1.16
+
+### Patch Changes
+
+- b50fa5b: Fixing attraction theme labels'
+
+## 4.1.15
+
+### Patch Changes
+
+- de2df9a: Updates to prepare for Explore JPL. Most updates are concerned with improving UX on AttractionCard
+
 ## 4.1.14
 
 ### Patch Changes

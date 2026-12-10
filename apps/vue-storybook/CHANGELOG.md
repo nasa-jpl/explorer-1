@@ -1,5 +1,84 @@
 # @explorer-1/vue-storybook
 
+## 0.2.23
+
+### Patch Changes
+
+- Updated dependencies [dbb89e8]
+  - @explorer-1/common@3.0.1
+  - @explorer-1/html@2.0.1
+  - @explorer-1/vue@2.0.1
+  - @explorer-1/common-storybook@0.2.4
+
+## 0.2.22
+
+### Patch Changes
+
+- 0422fb3: Fixing watched files in storybook
+- Updated dependencies [f8436b9]
+  - @explorer-1/common@3.0.0
+  - @explorer-1/html@2.0.0
+  - @explorer-1/vue@2.0.0
+  - @explorer-1/common-storybook@0.2.4
+
+## 0.2.21
+
+### Patch Changes
+
+- ceeb5ee: Dependency updates.
+- Updated dependencies [ceeb5ee]
+  - @explorer-1/common@2.1.9
+  - @explorer-1/html@1.1.5
+  - @explorer-1/vue@1.1.21
+  - @explorer-1/common-storybook@0.2.4
+
+## 0.2.20
+
+### Patch Changes
+
+- Updated dependencies [1c02529]
+  - @explorer-1/vue@1.1.20
+
+## 0.2.19
+
+### Patch Changes
+
+- Updated dependencies [9a56758]
+- Updated dependencies [ae5fb75]
+  - @explorer-1/vue@1.1.19
+
+## 0.2.18
+
+### Patch Changes
+
+- Updated dependencies [008fc92]
+  - @explorer-1/vue@1.1.18
+
+## 0.2.17
+
+### Patch Changes
+
+- Updated dependencies [873cf1d]
+  - @explorer-1/vue@1.1.17
+
+## 0.2.16
+
+### Patch Changes
+
+- Updated dependencies [b50fa5b]
+  - @explorer-1/vue@1.1.16
+
+## 0.2.15
+
+### Patch Changes
+
+- de2df9a: Updates to prepare for Explore JPL. Most updates are concerned with improving UX on AttractionCard
+- Updated dependencies [de2df9a]
+  - @explorer-1/common@2.1.8
+  - @explorer-1/common-storybook@0.2.3
+  - @explorer-1/vue@1.1.15
+  - @explorer-1/html@1.1.4
+
 ## 0.2.14
 
 ### Patch Changes

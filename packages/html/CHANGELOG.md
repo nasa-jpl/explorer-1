@@ -1,5 +1,23 @@
 # @explorer-1/html
 
+## 2.0.1
+
+### Patch Changes
+
+- dbb89e8: Updating icon class names.
+
+## 2.0.0
+
+### Major Changes
+
+- f8436b9: Updating icons to Material Symbols
+
+## 1.1.5
+
+### Patch Changes
+
+- ceeb5ee: Dependency updates.
+
 ## 1.1.4
 
 ### Patch Changes
