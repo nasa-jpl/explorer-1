@@ -59,21 +59,29 @@
           dark
           :edu="themeStore.theme === 'ThemeEdu'"
         />
-        <template v-if="themeStore.theme === 'defaultTheme'">
-          <!-- caltech aside -->
+        <div class="relative inline-block">
+          <!-- Your existing component -->
+          <LogoCaltechJpl class="lg:text-base text-sm text-white block" />
           <BaseLink
             variant="none"
-            href="https://caltech.edu"
+            href="https://www.caltech.edu"
             aria-label="Caltech"
-            class="lg:mb-8 mb-5"
-            link-class="inline-block"
-          >
-            <LogoCaltech class="lg:text-base text-sm text-white" />
-          </BaseLink>
-          <p class="font-display text-lg mb-12">
-            JPL is a federally funded research and development center managed for NASA by Caltech.
-          </p>
-        </template>
+            target="_blank"
+            rel="noopener noreferrer"
+            link-class="absolute top-0 left-0 h-full w-[56.5%]"
+          ></BaseLink>
+          <BaseLink
+            variant="none"
+            href="https://www.jpl.nasa.gov"
+            aria-label="NASA Jet Propulsion Laboratory"
+            target="_blank"
+            rel="noopener noreferrer"
+            link-class="absolute top-0 right-0 h-full w-[40.5%]"
+          ></BaseLink>
+        </div>
+        <p class="font-display text-lg mb-12">
+          JPL is a federally funded research and development center managed for NASA by Caltech.
+        </p>
       </div>
     </div>
     <!-- more from JPL buttons / links -->
@@ -199,7 +207,7 @@ import BaseLink from './../BaseLink/BaseLink.vue'
 import BaseButton from './../BaseButton/BaseButton.vue'
 import NavSocial from './../NavSocial/NavSocial.vue'
 import TheFooterSignUp from './../TheFooter/TheFooterSignUp.vue'
-import LogoCaltech from './../LogoCaltech/LogoCaltech.vue'
+import LogoCaltechJpl from './../LogoCaltechJpl/LogoCaltechJpl.vue'
 
 export type FooterNavItem = {
   titleLink: {
@@ -233,7 +241,7 @@ export default defineComponent({
     BaseButton,
     NavSocial,
     TheFooterSignUp,
-    LogoCaltech,
+    LogoCaltechJpl,
     IconExternal
   },
   props: {
