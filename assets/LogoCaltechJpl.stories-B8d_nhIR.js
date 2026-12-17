@@ -1,0 +1,5 @@
+import{L as t}from"./LogoCaltechJpl-BjgMsioz.js";import"./iframe-CoLrd_hQ.js";import"./preload-helper-PPVm8Dsz.js";const i={title:"Foundations/Logos/LogoCaltechJpl",component:t,argTypes:{size:{description:"Use TailwindCSS text size classes to control the size of the logo",control:{type:"select"},options:["text-xs","text-sm","text-base","text-lg","text-xl","text-2xl"]}},excludeStories:/.*Data$/,parameters:{viewMode:"docs",docs:{description:{component:"The Caltech JPL logo as an SVG. Size and color can be specified via tailwind text classes. This will only work with inlined SVG. This will not work when rendering the svg file via an `<img />` element."}}},render:o=>({components:{LogoCaltechJpl:t},setup(){return{args:o}},template:'<LogoCaltechJpl :class="`${args.size} text-black`" />'})},e={args:{size:"text-base"}},n=["BaseStory"];e.parameters={...e.parameters,docs:{...e.parameters?.docs,source:{originalSource:`{
+  args: {
+    size: 'text-base'
+  }
+}`,...e.parameters?.docs?.source}}};export{e as BaseStory,n as __namedExportsOrder,i as default};
