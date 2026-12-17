@@ -1,5 +1,11 @@
 # @explorer-1/common
 
+## 3.0.2
+
+### Patch Changes
+
+- a1a9b2a: Adds new Caltech JPL logo and updates footers to use it.
+
 ## 3.0.1
 
 ### Patch Changes

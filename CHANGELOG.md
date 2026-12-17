@@ -1,5 +1,11 @@
 # explorer-1
 
+## 5.0.2
+
+### Patch Changes
+
+- fdf3ddc: Adding Caltech JPL logo
+
 ## 5.0.1
 
 ### Patch Changes

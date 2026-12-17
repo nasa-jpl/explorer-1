@@ -1,5 +1,14 @@
 # @explorer-1/vue
 
+## 2.0.2
+
+### Patch Changes
+
+- 51210aa: Prevent text overlap in BlockInlineImage layouts with wide images and long content.
+- a1a9b2a: Adds new Caltech JPL logo and updates footers to use it.
+- Updated dependencies [a1a9b2a]
+  - @explorer-1/common@3.0.2
+
 ## 2.0.1
 
 ### Patch Changes
